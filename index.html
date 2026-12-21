@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The story of Ruby & Ellen</title>
+<meta name="claude:search" content="A birthday storybook website for Sarah in a fantasy manhwa style. Open the golden book, meet Ruby and Ellen, open a letter, make a wish on a candle cake and read the last page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Gowun+Batang&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="bloom" viewBox="-50 -50 100 100"><g fill="#fdf0b8" stroke="#c9a969" stroke-width="1.5"><ellipse cy="-24" rx="14" ry="24"/><ellipse cy="-24" rx="14" ry="24" transform="rotate(72)"/><ellipse cy="-24" rx="14" ry="24" transform="rotate(144)"/><ellipse cy="-24" rx="14" ry="24" transform="rotate(216)"/><ellipse cy="-24" rx="14" ry="24" transform="rotate(288)"/></g><circle r="11" fill="#e8c45f" stroke="#8a6c33"/><circle r="4" fill="#fff6cf"/></symbol>
+<symbol id="sprig" viewBox="0 0 100 100"><path d="M8 96C8 45 40 10 96 8" fill="none" stroke="#8a9879" stroke-width="2"/><g fill="#a9b798"><path d="M13 70q18-4 20-22q-18 4-20 22"/><path d="M36 34q2-18 22-18q-4 18-22 18"/><path d="M62 17q10 12 26 6q-10-12-26-6"/><path d="M9 62q-10-12-2-26q10 12 2 26"/></g><use href="#bloom" x="14" y="14" width="34" height="34"/><use href="#bloom" x="70" y="-4" width="22" height="22"/><use href="#bloom" x="-4" y="72" width="24" height="24"/></symbol>
+</defs></svg>
+
+<div id="loader" role="status"><svg viewBox="-50 -50 100 100"><use href="#bloom" x="-50" y="-50" width="100" height="100"/></svg><p>Gathering the petals…</p></div>
+
+<div id="intro">
+  <div class="book">
+    <div class="back"></div><div class="block"></div>
+    <div class="leaf l3"><span>For Sarah,<br>turn gently ✧</span></div>
+    <div class="leaf l2"></div><div class="leaf l1"></div>
+    <div class="coverwrap cover" style="overflow:visible">
+      <svg viewBox="-50 -50 100 100"><use href="#bloom" x="-50" y="-50" width="100" height="100"/></svg>
+      <h1><small>THE STORY OF</small>RUBY<br>&amp; ELLEN</h1>
+      <em>A Birthday Edition</em>
+    </div>
+  </div>
+  <button class="btn" id="begin">Begin the Story ✧</button>
+</div>
+
+<nav aria-label="Chapters">
+<a href="#reveal"><span>The reveal</span></a><a href="#meet"><span>The characters</span></a><a href="#letter"><span>A letter</span></a><a href="#page"><span>Our manhwa</span></a><a href="#wish"><span>Make a wish</span></a><a href="#last"><span>The last page</span></a>
+</nav>
+
+<main>
+<section id="reveal">
+  <div class="bg" data-bg="a"></div>
+  <div class="wrap">
+    <figure class="frame"><svg class="corner c1"><use href="#sprig"/></svg><div class="unveil" id="hero-art"><img data-img="a" width="735" height="830" alt="Ruby and Ellen laughing together over an open book"></div><svg class="corner c2"><use href="#sprig"/></svg></figure>
+    <div>
+      <p class="whisper">Some days deserve a little extra magic...</p>
+      <h2 class="hb" id="hb" aria-label="Happy Birthday, Sarah">HAPPY BIRTHDAY, SARAH ♡</h2>
+      <p class="today">Today, the story is all about you.</p>
+    </div>
+  </div>
+</section>
+
+<section id="meet">
+  <p class="chapter rv">CHAPTER ONE</p>
+  <h2 class="rv">Meet the characters</h2>
+  <div class="cast">
+    <article class="profile ellen rv" tabindex="0" data-spot="se">
+      <svg class="sig" viewBox="0 0 60 60" fill="none" stroke="#47573f" stroke-width="1.5"><path d="M48 8C26 12 16 28 12 52C30 46 46 32 48 8ZM12 52L38 22"/></svg>
+      <b>ELLEN</b><q>The storyteller</q><p>Silver-haired keeper of the pages, who wrote this one for you.</p></article>
+    <figure class="frame rv"><div class="unveil"><img data-img="c" width="736" height="1140" alt="Ellen gently patting Ruby's head at a golden table"></div><i class="spot" id="se" style="left:30%;top:56%"></i><i class="spot" id="sr" style="left:73%;top:58%"></i></figure>
+    <article class="profile ruby rv" tabindex="0" data-spot="sr">
+      <svg class="sig" viewBox="0 0 60 60" fill="none" stroke="#8a6c33" stroke-width="1.5"><path d="M8 44L6 16L20 28L30 10L40 28L54 16L52 44ZM10 51H50"/><circle cx="30" cy="35" r="4" fill="#7b4438"/></svg>
+      <b>RUBY</b><q>The birthday girl</q><p>Golden-haired heroine of today's chapter. Also known as Sarah.</p></article>
+  </div>
+</section>
+
+<section id="letter">
+  <p class="chapter rv">CHAPTER TWO</p>
+  <h2 class="rv">A little birthday letter</h2>
+  <button class="env rv" id="env" aria-expanded="false" aria-label="Open the letter from Dody"><span class="body"></span><span class="slip"></span><span class="front"></span><span class="flap"></span><span class="seal">E</span></button>
+  <p class="hint" id="hint">Touch the seal to open it</p>
+  <div class="sheetwrap" id="sheetwrap"><div>
+    <div class="sheet"><div class="ghost" id="ghost" aria-hidden="true"></div><div class="typed" id="typed" aria-live="off"></div></div>
+    <button class="quiet" id="skip">Show the whole letter</button>
+  </div></div>
+</section>
+
+<section id="page">
+  <div class="mast" aria-hidden="true" data-par="-.12">RUBY ✧</div>
+  <div class="spread">
+    <figure class="frame rv"><svg class="corner c1"><use href="#sprig"/></svg><div class="unveil"><img data-img="b" width="736" height="1298" alt="Ellen standing beside a surprised Ruby among yellow flowers"></div></figure>
+    <div class="side rv">
+      <p class="chapter">CHAPTER THREE</p>
+      <p class="pull">Every story has its own little moments of magic.</p>
+      <p class="byline">A PAGE FROM OUR MANHWA<br>STARRING RUBY &amp; ELLEN</p>
+    </div>
+    <p class="ko" lang="ko" aria-label="Happy birthday, in Korean">생일 축하해</p>
+  </div>
+</section>
+
+<section id="wish">
+  <p class="chapter rv">CHAPTER FOUR</p>
+  <h2 class="rv">Make a wish</h2>
+  <svg class="cake rv" viewBox="0 0 360 330" role="img" aria-label="Three-tier birthday cake with five candles">
+    <defs><radialGradient id="glow"><stop offset="0" stop-color="#fff2a8" stop-opacity=".95"/><stop offset="1" stop-color="#ffd35c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cr" x1="0" x2="1"><stop offset="0" stop-color="#e9ddba"/><stop offset=".4" stop-color="#fffaea"/><stop offset="1" stop-color="#dccb9c"/></linearGradient></defs>
+    <ellipse cx="180" cy="300" rx="165" ry="18" fill="#c9a969"/><ellipse cx="180" cy="295" rx="155" ry="15" fill="#f1dfa9"/><path d="M160 308h40l14 18h-68z" fill="#b8944e"/>
+    <g id="tiers"></g><g id="candles"></g>
+  </svg>
+  <button class="btn" id="wishbtn">Make a Wish, Sarah ✨</button>
+  <p class="msg" id="msg" aria-live="polite">May this new chapter be your most beautiful one yet.</p>
+</section>
+
+<section id="last">
+  <p class="chapter rv">THE LAST PAGE</p>
+  <div class="trio" id="trio">
+    <figure class="frame"><img data-img="a" width="735" height="830" alt="Ruby and Ellen laughing over a book"></figure>
+    <figure class="frame"><img data-img="c" width="736" height="1140" alt="Ellen patting Ruby's head"></figure>
+    <figure class="frame"><img data-img="b" width="736" height="1298" alt="Ellen and Ruby among flowers"></figure>
+  </div>
+  <h2 class="rv">To new beginnings, beautiful memories and endless possibilities.</h2>
+  <p class="final rv">Happy Birthday, Sarah!</p>
+  <p class="sign rv">With warm wishes, Ellen ♡</p>
+  <button class="btn rv" id="again">Read the story again</button>
+</section>
+</main>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="cur" id="cring"></div><div class="cur" id="cdot"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
