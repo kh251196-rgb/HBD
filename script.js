@@ -1,4 +1,4 @@
-const IMG={a:"images/image-1.jpg",b:"images/image-2.jpg",c:"images/image-3.jpg"};
+const IMG={a:"image-1.jpg",b:"image-2.jpg",c:"image-3.jpg"};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 $$('[data-img]').forEach(i=>i.src=IMG[i.dataset.img]);
